@@ -57,7 +57,7 @@ The strategy exactly as presented, 2016 to 2023, before costs.
 
 **Verdict: no edge before costs.**
 
-[R CHART LINE]
+![Cumulative result in R](plots/equity_curve_r.png)
 
 ### 2. Study: `notebooks/02_study.ipynb`
 
@@ -69,7 +69,7 @@ A condition only counts if it holds on most markets and in most years, not on th
 - Other conditions (only first breakouts, only medium breakouts, only fast returns) pointed the same way but were weaker and less consistent.
 - The notebook ends with a fixed list of rules and observations to test next. The list is closed: nothing gets added or dropped after seeing more data.
 
-[USD CHART LINE]
+![Cumulative P&L in dollars](plots/equity_curve_usd.png)
 
 ### 3. Test: coming next
 
