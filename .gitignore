@@ -4,3 +4,7 @@ __pycache__/
 
 data/raw/
 data/holdout/
+
+plots/website/
+notebooks/site_plots.ipynb
+notebooks/images/
